@@ -1,7 +1,8 @@
 [
     {
         "name": "По умолчанию",
-        "config": "follow.json"
+        "config": "follow.json",
+		"userbot": true
     },
     {
         "name": "Только TDH9",
